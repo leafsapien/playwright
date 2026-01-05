@@ -1,0 +1,22 @@
+{
+  "name": "playwright-crowdfunding-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://harveztcirkle.netlify.app/"
+  },
+  "keywords": ["playwright", "testing", "automation", "she-codes"],
+  "author": "She Codes 2026 Cohort",
+  "license": "ISC",
+  "description": "Playwright test automation suite for Harvezt Cirkle crowdfunding platform - She Codes 2026 MasterClass learning project",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3",
+    "playwright-bdd": "^8.4.2"
+  }
+}
