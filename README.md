@@ -1,7 +1,7 @@
-# 🎭 Harvezt Cirkle Playwright Tests
+# 🎭 Playwright Tests
 
 > 🎓 **She Codes 2026 MasterClass Learning Project**  
-> Welcome to the Playwright testing suite for Harvezt Cirkle, a crowdfunding platform for urban gardens! This project is designed to teach absolute beginners how to write, run, and debug automated tests using Playwright. Get ready to level up your testing skills! 🚀
+> Welcome to the Playwright testing suite for a crowdfunding platform for urban gardens lovingly named "Harvest Circle"! This project is designed to teach absolute beginners how to write, run, and debug automated tests using Playwright. Get ready to level up your testing skills! 🚀
 
 ---
 
